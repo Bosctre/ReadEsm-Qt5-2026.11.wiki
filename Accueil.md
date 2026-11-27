@@ -22,7 +22,7 @@ C'est un portage de ReadESM d'Andreas Gölzer vers Qt 6 (Qt 5.15 toujours pris e
 ## Démarrage rapide
 
 1. Téléchargez l'installateur de votre système sur les [Releases GitHub](https://github.com/Bosctre/ReadEsm-Qt5-2026.11/releases) ou sur [SourceForge](https://sourceforge.net/projects/readesm-qt5-2026-11/files/).
-2. Lisez votre carte conducteur avec un lecteur PC/SC et [Cardpeek](https://github.com/pannzh/cardpeek) pour obtenir un fichier `.ddd`.
+2. Lisez votre carte conducteur avec un lecteur PC/SC et [Cardpeek](https://github.com/L1L1/cardpeek) pour obtenir un fichier `.ddd`.
 3. Lancez ReadEsm et choisissez **Fichier → Ouvrir**, ou tapez `readesm carte.ddd rapport.html`.
 
 > ⚠️ Un fichier `.ddd` contient des données personnelles. Ne publiez jamais de vrais fichiers ni de rapports : voir [Données personnelles](FR-Donnees-personnelles).
