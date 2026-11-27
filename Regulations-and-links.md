@@ -10,7 +10,7 @@
 
 - ReadEsm-Qt5: [GitHub](https://github.com/Bosctre/ReadEsm-Qt5-2026.11), [SourceForge](https://sourceforge.net/projects/readesm-qt5-2026-11/)
 - Original ReadESM by Andreas Gölzer: <https://sourceforge.net/projects/readesm/>
-- [Cardpeek](https://github.com/pannzh/cardpeek), to read smart cards.
+- [Cardpeek](https://github.com/L1L1/cardpeek), to read smart cards.
 - Fahrlinux, another way to read driver cards on Linux.
 - The ERCA website FAQ answers general questions about digital tachographs.
 
