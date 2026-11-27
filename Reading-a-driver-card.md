@@ -5,7 +5,7 @@ ReadEsm does not read the card itself. You first need a `.ddd` file, produced by
 ## What you need
 
 - A USB smart card reader that complies with **PC/SC** and **CCID** (and USB 2.0, FCC). The author uses an Ingenico Liteo reader (around €15), which is enough.
-- The free software [Cardpeek](https://github.com/pannzh/cardpeek) (also available for Windows and macOS).
+- The free software [Cardpeek](https://github.com/L1L1/cardpeek) (also available for Windows and macOS).
 
 ## Install the tools (Debian / Ubuntu)
 
