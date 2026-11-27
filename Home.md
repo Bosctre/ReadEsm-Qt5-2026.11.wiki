@@ -22,7 +22,7 @@ It is a port of ReadESM by Andreas Gölzer to Qt 6 (Qt 5.15 still supported), fo
 ## Quick start
 
 1. Download the installer for your system from [GitHub Releases](https://github.com/Bosctre/ReadEsm-Qt5-2026.11/releases) or [SourceForge](https://sourceforge.net/projects/readesm-qt5-2026-11/files/).
-2. Read your driver card with a PC/SC reader and [Cardpeek](https://github.com/pannzh/cardpeek) to obtain a `.ddd` file.
+2. Read your driver card with a PC/SC reader and [Cardpeek](https://github.com/L1L1/cardpeek) to obtain a `.ddd` file.
 3. Start ReadEsm and choose **File → Open**, or run `readesm card.ddd report.html`.
 
 > ⚠️ A `.ddd` file contains personal data. Never publish real files or reports: see [Privacy](Privacy).
