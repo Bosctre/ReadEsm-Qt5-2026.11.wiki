@@ -5,7 +5,7 @@ ReadEsm ne lit pas la carte lui-même. Il faut d'abord un fichier `.ddd`, produi
 ## Matériel nécessaire
 
 - Un lecteur de cartes à puce USB conforme aux normes **PC/SC** et **CCID** (et USB 2.0, FCC). L'auteur utilise un lecteur Ingenico Liteo (autour de 15 €), qui suffit.
-- Le logiciel libre [Cardpeek](https://github.com/pannzh/cardpeek) (existe aussi pour Windows et macOS).
+- Le logiciel libre [Cardpeek](https://github.com/L1L1/cardpeek) (existe aussi pour Windows et macOS).
 
 ## Installer les outils (Debian / Ubuntu)
 
